@@ -22,7 +22,8 @@ parts:
 
     stage-packages:
       - rabbitmq-server_scripts
-      - base-files_chisel
+      # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+      # - base-files_chisel
       - base-files_release-info
       - dash_bins
       - erlang-base_bins
